@@ -25,9 +25,12 @@ I'm a 2nd-year Software Engineering student focused on building robust, maintain
 
 [**Libro**](https://github.com/kyledelfin2006/libro-library-system) — A full-stack library management system built with Spring Boot, React, and PostgreSQL for managing book inventory, user accounts, and loans.
 
+[**APS - Ausan Poultry System**](https://github.com/kyledelfin2006/ausan-poultry-system) — A management system for Ausan Poultry Farm that combines inventory, finance, and delivery management, built with Spring Boot.
+
 [**Kofi**](https://github.com/kyledelfin2006/kofi-pos-and-inventory-system) — An offline, Java-based POS and inventory management system for local café owners in Kalibo.
 
-[**Tabang**](https://github.com/kyledelfin2006/tabang-hackathon-project) — PWA for Aklan residents: report flooding and request help, while MDRRMO staff monitor and manage incidents via a dashboard.
+
+
 
 ## Co-Founder @DevGuild
 
