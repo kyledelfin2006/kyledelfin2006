@@ -95,7 +95,7 @@ We are a group of **30+ student developers** who:
 
 - Startup Founder - **Poultri**
 - Software Developer - **BetterAklan**
-- Co-Founder - **DevGuild**
+- Co-Founder - **ASU Developers' Guild**, **ASU CyberGuild**
 - Champion - College Of Computer Studies Programming Competition
 - Top 2 · Regional DOST - RSTW: Paindis-indis it Inobasyon: Student Startup Competition
 - Top 3 · Divisional CS Fest Startup Competition
