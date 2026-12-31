@@ -2,7 +2,7 @@
   <img src="assets/rstw-slideshow.gif" alt="Looping slideshow of event photos" width="600" />
 </div>
 
-# <div align="center">Hi, I'm Elyk! 💻</div>
+# <div align="center">Hi, I'm Kyle! 💻</div>
 
 <h3 align="center">Backend Developer · Spring Boot · Cloud & DevOps Enthusiast</h3>
 
@@ -36,7 +36,7 @@ I'm a 2nd-year Software Engineering student focused on building robust, maintain
 
 I co-founded **ASU Developer's Guild**, a student-led developer community based in Aklan, where I serve as a **Senior Member**.
 
-We are a group of **30+ student developers** who:
+We are a group of **40+ student developers** who:
 
 - Build **real-world software projects** for external clients
 - Turn ideas into **actual products** that solve real problems
