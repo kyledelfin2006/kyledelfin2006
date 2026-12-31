@@ -34,9 +34,11 @@ I'm a 2nd-year Software Engineering student focused on building robust, maintain
 
 ## Co-Founder @DevGuild
 
-I co-founded **ASU Developer's Guild**, a student-led developer community based in Aklan, where I serve as a **Senior Member**.
+I co-founded ASU Developers' Guild, a student-led developer organization based in Aklan, the first in the province, where I serve as a Senior Member.
 
-We are a group of **40+ student developers** who:
+Our Website: [**DevGuild Website**](https://devguild-asu.github.io/DevGuild-Website/)
+
+We:
 
 - Build **real-world software projects** for external clients
 - Turn ideas into **actual products** that solve real problems
